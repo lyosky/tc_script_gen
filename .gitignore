@@ -8,3 +8,4 @@ build/
 server/data/
 web/.vite/
 coverage/
+.reasonix/
